@@ -1,3 +1,11 @@
-| Definition | Endpoint | Request Body | Response |
+# Get All Products
+
+| METHOD | Endpoint | Request Body | Response |
 | --- | --- | --- | --- |
-| Create Product | GET /api/products | Product details | List of all products with details | 
+| GET | /api/products | NIL | List of all products with details | 
+
+# Create Product
+
+| METHOD | Endpoint | Request Body | Response |
+| --- | --- | --- | --- |
+| POST | /api/products/new | Products details (Product name, description, category, price per unit, and quantity) | Create product details | 
